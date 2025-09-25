@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editkaro Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Editkaro.in</div>
+    <nav>
+      <ul>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to Editkaro.in</h1> 
+    <p>Social Media Marketing & Video Editing Agency</p>
+    <a href="#portfolio" class="btn">Explore Work</a>
+  </section>
+
+  <!-- Filter Buttons -->
+  <section id="portfolio" class="portfolio">
+    <h2>Our Work</h2>
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="short">Short-form</button>
+      <button class="filter-btn" data-category="long">Long-form</button>
+      <button class="filter-btn" data-category="gaming">Gaming</button>
+      <button class="filter-btn" data-category="ads">Ads</button>
+    </div>
+
+    <!-- Portfolio Gallery -->
+    <div class="portfolio-gallery">
+      <div class="item short"><video src="images/vdoe.mp4" autoplay muted playsinline controls></video><p>Short Video</p></div>
+      <div class="item gaming"><video src="images/gmg.mp4" autoplay muted playsinline controls></video><p>Gaming Video</p></div>
+      <div class="item Ads"><video src="images/advertisement.mp4" autoplay muted playsinline controls></video><p>Advertisement Video</p></div>
+      
+    </div>
+     <div class="portfolio-gallery2">
+     <div class="items Long"><video src="images/longvdo.mp4" autoplay muted playsinline controls></video><p>Long Video</p></div>
+   </div>
+
+    
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+      We are a creative agency specializing in video editing, ads, documentaries, gaming edits, and more. 
+      Our mission is to deliver visually stunning and impactful media that helps brands shine.
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Editkaro.in | Designed by VaultOfCodes</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
